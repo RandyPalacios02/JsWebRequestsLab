@@ -1,0 +1,45 @@
+¿Qué es el objeto generado por XMLHttpRequest?
+
+El objeto XMLHttpRequest es un objeto de JavaScript que permite realizar peticiones HTTP a un servidor desde el navegador sin necesidad de recargar la página. Se utiliza para consumir APIs y obtener datos en formatos como JSON o XML de manera asíncrona.
+
+¿Qué hace el método open de xhr?
+
+El método open se utiliza para configurar la petición HTTP. En él se indica el tipo de petición (GET, POST, etc.), la URL del recurso que se va a solicitar y si la petición será asíncrona o no.
+
+Ejemplo:
+
+xhr.open("GET", url, true);
+
+¿Qué hace el método onload de xhr?
+
+El método onload se ejecuta cuando la petición HTTP se completa exitosamente y el servidor responde correctamente. Dentro de esta función se procesa la respuesta recibida, normalmente convirtiendo el JSON en un objeto o arreglo de JavaScript.
+
+¿Qué muestra la consola al escribir data?
+
+La consola muestra un arreglo de objetos que contiene la información obtenida desde la API fakestoreapi, donde cada objeto representa un producto con propiedades como id, title, price, description y category.
+
+Recorrido del arreglo dentro de xhr.onload
+
+Dentro de la función xhr.onload se recorre el arreglo devuelto por la API utilizando el método forEach, imprimiendo cada elemento en la consola para verificar que los datos fueron recibidos correctamente.
+
+Ejemplo:data.forEach(element => {
+    console.log(element);
+});
+
+¿Qué significa => en el código?
+El símbolo => representa una arrow function o función flecha en JavaScript. Es una forma más corta y moderna de escribir funciones. Además, las arrow functions no generan su propio contexto this, lo que facilita su uso en callbacks.
+Ejemplo:element => console.log(element)
+
+¿Cómo cambia de color el botón y cómo se deshabilita?
+El botón cambia de color mediante clases definidas en el archivo CSS, las cuales se aplican o se quitan desde JavaScript según el estado del botón.
+El botón se deshabilita utilizando la propiedad disabled, asignándole el valor true, lo que impide que el usuario pueda interactuar con él.
+
+Ejemplo:button.disabled = true;
+
+es una arrow function, una forma corta de escribir funciones en JavaScript.
+No crea su propio this y hace el código más limpio.
+element => console.log(element)
+
+
+El cambio de color del botón se realiza mediante la asignación de clases CSS utilizando la propiedad classList.add, lo que permite aplicar estilos definidos en el archivo CSS.
+El botón se deshabilita usando la propiedad disabled del elemento HTML, lo que evita que el usuario pueda volver a interactuar con él y además cambia su apariencia visual.
